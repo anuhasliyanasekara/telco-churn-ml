@@ -1,0 +1,5 @@
+Attribute,Group,N,Actual churn rate,Predicted churn rate,Recall (TPR),Precision,False positive rate
+gender,Female,687,0.2809,0.3799,0.7565,0.5594,0.2328
+gender,Male,722,0.2507,0.392,0.8122,0.5194,0.2514
+SeniorCitizen,0,1187,0.2325,0.3395,0.7464,0.5112,0.2162
+SeniorCitizen,1,222,0.4414,0.6351,0.8878,0.617,0.4355
